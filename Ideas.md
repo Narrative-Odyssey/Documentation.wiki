@@ -1,0 +1,11 @@
+- We could make blocks animation (like an enderman updating a clock build live).
+- Spell effect which writes text in blocks.
+- Remove Clippy in favour of a Tutorial and a command that displays links (alias for `/help`).
+- Add a message deleter. Expand the Chat API to be able to pause chat and resume it - for quests.
+- Ability description.
+- Ability range outlines.
+- Make an alternative config reader.
+- Quest idea: You help a casual NPC do something mischievous (baker or something). This NPC should appear later down the line of quests doing something worse.
+- Statistics and formulas for various aspects, such as damage dealt, kills to players, kills to non-players, deaths to players, failed-to-passed quest comparison statistics, how many players have a quirk and etc.
+- Expand Combat Mode.
+- https://canary.discord.com/channels/419628763102314527/420271000874254356/890858090256269362
