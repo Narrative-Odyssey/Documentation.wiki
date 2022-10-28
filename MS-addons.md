@@ -27,7 +27,6 @@
 | **Condition**               | **Description**                                                                                              |
 |-----------------------------|--------------------------------------------------------------------------------------------------------------|
 | `placeholder %placeholder%` | Returns `true`/`false` or `yes`/`no`. Use `placeholder %placeholder%:value__with__spaces` to check equality. |
-| `hascosmetic (cosmetic)` ||
 | `hastag (tag)` ||
 | `hasquirkskin (quirk;skin)[;chroma]` ||
 | `abilitymodeactive` ||
