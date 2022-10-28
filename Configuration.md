@@ -4,7 +4,6 @@ List:
 * [Variables](#Variables)
 * [Nameplates](#Nameplates)
 * [Custom Items](#Custom-Items)
-* [Fountain](#Fountain)
 * [Discord](#Discord)
 * [Player Status (MOTD)](#Player-Status-motd)
 * [Tags](#Tags)
@@ -46,18 +45,6 @@ CustomItems:
         isUndroppable: true
         isStatic: true
 ```
-
-
-
----
-## Fountain:
-
-* **File name:** `fountain.yml`
-* `enabled`
-* `interval` - in server ticks.
-* `chance` - up to 100%.  0% does nothing.
-* `location` - Format `world,x,y,z`.
-* `radius` - Block radius of stone blocks. Best ignore, but this makes it more flexible to the fountain size.
 
 
 
