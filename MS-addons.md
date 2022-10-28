@@ -16,9 +16,6 @@
 | `meta_quirk_tier_[1,2,3]` | |
 | `meta_quirk_internal` | Internal name. |
 | `meta_quirk_lowercase` | Lowercased internal name. |
-| `meta_quirk_refund_name` | Refund quirk name. |
-| `meta_quirk_refund_tier2` | Refund quirk tier 2 status. |
-| `meta_quirk_refund_tier3` | Refund quirk tier 2 status. |
 | `meta_rpranks` | Formats a string of rp groups the target inherits in format `&6Group&e, `. This is used in the Crate system to display which groups the player will lose when they roll. |
 | `meta_active_tag` | Gives the name of the active tag of a player. |
 | `meta_tag_(tagNameLowercase)` | Returns what the tag display name looks like. |
