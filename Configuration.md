@@ -2,7 +2,6 @@
 
 List:
 * [Variables](#Variables)
-* [Placeholders](#Placeholders)
 * [Nameplates](#Nameplates)
 * [Custom Items](#Custom-Items)
 * [Fountain](#Fountain)
@@ -19,20 +18,15 @@ Every configuration change requires a reload of the plugin ([[Commands]]). Any M
 ---
 ## Variables:
 
+* **File name:** `config.yml`
 * `rpranks` - String List. Defines the rp ranks used by the `%cerberus_rpranks%` and `%cerberus_nameplategroup%` [[placeholders]].
-
-
-
----
-## Placeholders:
-
-* `identifier` - String. The placeholder identifier. E.g. `%<identifier>_<arguments>%`. This defaults to `cerberus`.
 
 
 
 ---
 ## Nameplates;
 
+* **File name:** `nameplate.yml`
 * Map of LP permission groups, and the prefix that should be assigned to them. Reverse key priority results in which prefix will be chosen, as long as the player is in the defined group.
 
 
@@ -40,6 +34,7 @@ Every configuration change requires a reload of the plugin ([[Commands]]). Any M
 ---
 ## Custom Items:
 
+* **File name:** `customItems.yml`
 * Map of magic items and their custom properties.
 * Current properties:
     - `isUndroppable` (boolean)
@@ -57,6 +52,7 @@ CustomItems:
 ---
 ## Fountain:
 
+* **File name:** `fountain.yml`
 * `enabled`
 * `interval` - in server ticks.
 * `chance` - up to 100%.  0% does nothing.
@@ -68,6 +64,7 @@ CustomItems:
 ---
 ## Discord:
 
+* **File name:** `discord.yml`
 * `token` - NEVER SHARE OR CHANGE.
 * `errorLog` - ID of a discord error log channel.
 * `minecraft` - ID of what should be considered the minecraft channel for the bridge.
@@ -80,6 +77,7 @@ CustomItems:
 ---
 ## Player Status (MOTD):
 
+* **File name:** `playerStatus.yml`
 * `line1` - Supports color codes and CMI's gradient color codes.
 * `line2` - Same as above.
 
@@ -88,6 +86,7 @@ CustomItems:
 ---
 ## Tags:
 
+* **File name:** `tags.yml`
 * Map of internal tag names, and their in-game names.
 
 
@@ -95,6 +94,7 @@ CustomItems:
 ---
 ## Quirk Skins:
 
+* **File name:** `quirkSkins.yml`
 * Tree defining quirk skins. Structure:
 ```yml
 QuirkSkins:
@@ -116,6 +116,7 @@ To make main spells be recast, check out https://trello.com/c/f3tLFYlJ/27-quirk-
 ---
 ## Quirk Manager:
 
+* **File name:** `quirks.yml`
 * `QuirkDuration` - Spell tag that should be set for all buff spells of a quirk. All spells with this tag are cleansed from the player whenever their quirk is modified.
 * `quirks` - Map of all quirk components.
 **A Quirk Component:**
