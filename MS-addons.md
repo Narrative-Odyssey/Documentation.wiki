@@ -16,7 +16,6 @@
 | `meta_quirk_tier_[1,2,3]` | |
 | `meta_quirk_internal` | Internal name. |
 | `meta_quirk_lowercase` | Lowercased internal name. |
-| `meta_rpranks` | Formats a string of rp groups the target inherits in format `&6Group&e, `. This is used in the Crate system to display which groups the player will lose when they roll. |
 | `meta_active_tag` | Gives the name of the active tag of a player. |
 | `meta_tag_(tagNameLowercase)` | Returns what the tag display name looks like. |
 | `meta_quirkskin[_chroma]_active[_formal](_<quirk>)(_<quirkSkin>)[_<chroma>]` | Automatically created for every quirk skin and its chromas. If `_chroma` modifier is specified, `_<chroma>` parameter must be specified at the end. If `_formal` modifier is specified, the returned value will be the formal name, otherwise, it will be the internal name. |
@@ -30,7 +29,7 @@
 |-----------------------------|--------------------------------------------------------------------------------------------------------------|
 | `placeholder %placeholder%` | Returns `true`/`false` or `yes`/`no`. Use `placeholder %placeholder%:value__with__spaces` to check equality. |
 | `hascosmetic (cosmetic)` ||
-| `hastagg (tag)` ||
+| `hastag (tag)` ||
 | `hasquirkskin (quirk;skin)[;chroma]` ||
 | `abilitymodeactive` ||
 
