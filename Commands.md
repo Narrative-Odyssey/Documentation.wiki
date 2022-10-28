@@ -9,4 +9,3 @@ List:
 * `/keys`
 * `/cosmetic`
 * `/tags`
-* `/dailybonus`
