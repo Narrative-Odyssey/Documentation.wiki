@@ -1,7 +1,6 @@
 # Modules:
 
 List:
-* [Variables](#Variables)
 * [Nameplates](#Nameplates)
 * [Custom Items](#Custom-Items)
 * [Discord](#Discord)
@@ -11,14 +10,6 @@ List:
 * [Quirk Manager](#Quirk-Manager)
 
 Every configuration change requires a reload of the plugin ([[Commands]]). Any MagicSpells-related configuration also requires a MAgicSpells reload.
-
-
-
----
-## Variables:
-
-* **File name:** `config.yml`
-* `rpranks` - String List. Defines the rp ranks used by the `%cerberus_rpranks%` and `%cerberus_nameplategroup%` [[placeholders]].
 
 
 
