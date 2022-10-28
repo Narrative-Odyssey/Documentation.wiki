@@ -4,5 +4,4 @@
 | `%cerberus_sendas_<playername>_<message>%` | The `<playername>` parameter is optional and only works if the player is valid, otherwise the target is used. The used player is forced to send the specified message, which can include a `/` to be executed as a command. |
 | `%cerberus_nameplategroup%` | Returns the highest nameplate group the target owns. The list goes from `donator` to all RP groups, to `owner`. This is used in the nameplate system to cast the spell for the appropriate group. |
 | `%cerberus_quirk_(parameter)%` | Where parameters are `internal`, `lowcase` or `tier_(tier)`. |
-| `%cerberus_dailybonus_(parameter)%` | Where parameters are `cooldown`, `days` and `passed`. |
 | `%cerberus_lorecontains_(text)%` | Returns true if any line on the player's held item contains specified text. |
