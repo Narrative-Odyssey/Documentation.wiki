@@ -11,7 +11,6 @@
 
 | **Variable** | **Description** |
 |--------------|-----------------|
-| `meta_keys` | Can be set. |
 | `meta_quirk` | Color coded, full name. |
 | `meta_quirk_tier_[1,2,3]` | |
 | `meta_quirk_internal` | Internal name. |
