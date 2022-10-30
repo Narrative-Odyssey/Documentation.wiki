@@ -44,11 +44,10 @@ CustomItems:
 
 * **File name:** `discord.yml`
 * `token` - NEVER SHARE OR CHANGE.
-* `errorLog` - ID of a discord error log channel.
-* `minecraft` - ID of what should be considered the minecraft channel for the bridge.
 * `restAPIURL`
 * `linkURL`
 * `jdaDebug`
+* `channels` - map of channel names and their IDs. Current channel name keys are: `minecraft`, `staffChat` & `commandSpy`.
 
 
 
