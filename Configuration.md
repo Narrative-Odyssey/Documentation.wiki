@@ -61,14 +61,6 @@ CustomItems:
 
 
 ---
-## Tags:
-
-* **File name:** `tags.yml`
-* Map of internal tag names, and their in-game names.
-
-
-
----
 ## Quirk Skins:
 
 * **File name:** `quirkSkins.yml`
