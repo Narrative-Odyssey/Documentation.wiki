@@ -6,4 +6,3 @@ List:
 * `/link` - Only creates a URL for Discord linking.
 * `/quirk`
 * `/quirkskin`
-* `/tags`
