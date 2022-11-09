@@ -11,11 +11,11 @@
 
 | **Variable** | **Description** |
 |--------------|-----------------|
-| `meta_quirk` | Color coded, full name. |
-| `meta_quirk_tier_[1,2,3]` | |
-| `meta_quirk_internal` | Internal name. |
-| `meta_quirk_lowercase` | Lowercased internal name. |
-| `meta_quirkskin[_chroma]_active[_formal](_<quirk>)(_<quirkSkin>)[_<chroma>]` | Automatically created for every quirk skin and its chromas. If `_chroma` modifier is specified, `_<chroma>` parameter must be specified at the end. If `_formal` modifier is specified, the returned value will be the formal name, otherwise, it will be the internal name. |
+| `meta_kit` | Color coded, full name. |
+| `meta_kit_tier_[1,2,3]` | |
+| `meta_kit_internal` | Internal name. |
+| `meta_kit_lowercase` | Lowercased internal name. |
+| `meta_kitskin[_chroma]_active[_formal](_<kit>)(_<kitSkin>)[_<chroma>]` | Automatically created for every kit skin and its chromas. If `_chroma` modifier is specified, `_<chroma>` parameter must be specified at the end. If `_formal` modifier is specified, the returned value will be the formal name, otherwise, it will be the internal name. |
 
 
 
@@ -25,7 +25,7 @@
 | **Condition**               | **Description**                                                                                              |
 |-----------------------------|--------------------------------------------------------------------------------------------------------------|
 | `placeholder %placeholder%` | Returns `true`/`false` or `yes`/`no`. Use `placeholder %placeholder%:value__with__spaces` to check equality. |
-| `hasquirkskin (quirk;skin)[;chroma]` ||
+| `haskitskin (kit;skin)[;chroma]` ||
 | `abilitymodeactive` ||
 
 
