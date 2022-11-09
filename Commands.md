@@ -4,5 +4,5 @@ List:
 * `/cerberus`
   * `/cerberus reload` - I documented this one because it's simply the most important core command.
 * `/link` - Only creates a URL for Discord linking.
-* `/quirk`
-* `/quirkskin`
+* `/kit`
+* `/kitskin`
