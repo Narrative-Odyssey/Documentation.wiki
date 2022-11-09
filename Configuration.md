@@ -77,7 +77,7 @@ CustomItems:
         chromas:
             <Chroma>: "&6In-game name"
 ```
-To make main spells be recast, check out https://trello.com/c/f3tLFYlJ/27-quirk-skins.
+To make main spells be recast, check out [this page](https://github.com/Narrative-Odyssey/Narrative-Odyssey/wiki/Spell-Config#kit-skins).
 
 
 
