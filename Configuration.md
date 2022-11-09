@@ -6,8 +6,8 @@ List:
 * [Discord](#Discord)
 * [Player Status (MOTD)](#Player-Status-motd)
 * [Tags](#Tags)
-* [Quirk Skins](#Quirk-Skins)
-* [Quirk Manager](#Quirk-Manager)
+* [Kit Skins](#Kit-Skins)
+* [Kit Manager](#Kit-Manager)
 
 Every configuration change requires a reload of the plugin ([[Commands]]). Any MagicSpells-related configuration also requires a MAgicSpells reload.
 
@@ -61,20 +61,20 @@ CustomItems:
 
 
 ---
-## Quirk Skins:
+## Kit Skins:
 
-* **File name:** `quirkSkins.yml`
-* Tree defining quirk skins. Structure:
+* **File name:** `kitSkins.yml`
+* Tree defining kit skins. Structure:
 ```yml
-QuirkSkins:
-    <Quirk>:
+kitSkins:
+    <Kit>:
         # Without chroma, this should be a string value, defining in-game name.
-        <QuirkSkin>: "&6Name"
+        <KitSkin>: "&6Name"
         # For chromas,. this should be a configuration section.
-        <QuirkSkin>:
+        <kitSkin>:
             # Skin's in-game name.
             name: "&6Name"
-            # Map of quirk skin names.
+            # Map of kit skin names.
             chromas:
                 <Chroma>: "&6In-game name"
 ```
@@ -83,17 +83,17 @@ To make main spells be recast, check out https://trello.com/c/f3tLFYlJ/27-quirk-
 
 
 ---
-## Quirk Manager:
+## Kit Manager:
 
-* **File name:** `quirks.yml`
-* `QuirkDuration` - Spell tag that should be set for all buff spells of a quirk. All spells with this tag are cleansed from the player whenever their quirk is modified.
-* `quirks` - Map of all quirk components.
-**A Quirk Component:**
+* **File name:** `kits.yml`
+* `QuirkDuration` - Spell tag that should be set for all buff spells of a kit. All spells with this tag are cleansed from the player whenever their kit is modified.
+* `kits` - Map of all kit components.
+**A Kit Component:**
 ```
-quirks:
+kits:
     Invisibility:
         item: white_stained_glass
-        colorQuirk: "&b"
+        colorKit: "&b"
         colorColon: "&f"
         colorAbility: "&e"
         card: hwFIKUZK
@@ -104,13 +104,13 @@ quirks:
         tier3: "Absolute Vanish"
 ```
 * The key should be the internal name, formal cased, but it should be the shortened version (e.g. HHHC), with no spaces in between words.
-* `profile` (int, no quotes) - This is only here so the quirk roster list can be updated automatically. If no profile is defined, it won't list the quirk there.
-* `item` - Defines the material type for the quirk's crate icon. Must be specified.
-* `card` - The card ID from a public Trello board (preferably main board). It's optional if this quirk is just being tested. If the link of this card is `https://trello.com/c/lycsMw6C/616-configuration`, then it's ID is `lycsMw6C`.
-* `name` - Define the in-game name of the quirk, with colors.
+* `profile` (int, no quotes) - This is only here so the kit roster list can be updated automatically. If no profile is defined, it won't list the kit there.
+* `item` - Defines the material type for the kit's crate icon. Must be specified.
+* `card` - The card ID from a public Trello board (preferably main board). It's optional if this kit is just being tested. If the link of this card is `https://trello.com/c/lycsMw6C/616-configuration`, then it's ID is `lycsMw6C`.
+* `name` - Define the in-game name of the kit, with colors.
 * `colorColon` - Defaults to `&f`.
-* `unlisted` - Doesn't let users display the Trello card for this quirk. It also doesn't include it in the Crate preview. This property is optimal for situations where a quirk is only being tested.
-* Here are the specific ability configurations where you define the ability name: `basic`, `extra`. `passive`, `tier1a`, `tier1b`, `tier1c`, `tier2` & `tier3`. If you don't define this name, it won't be given to the player in Ability Mode. The cast item format for it is `(quirkLowcase)-(ability)` (example: `invisibility-basic`).
+* `unlisted` - Doesn't let users display the Trello card for this kit. It also doesn't include it in the Crate preview. This property is optimal for situations where a kit is only being tested.
+* Here are the specific ability configurations where you define the ability name: `basic`, `extra`. `passive`, `tier1a`, `tier1b`, `tier1c`, `tier2` & `tier3`. If you don't define this name, it won't be given to the player in Ability Mode. The cast item format for it is `(kitLowcase)-(ability)` (example: `invisibility-basic`).
 * Also note that most properties aren't necessary.
 ```
 Copy:
