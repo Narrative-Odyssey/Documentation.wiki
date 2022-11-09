@@ -86,7 +86,7 @@ To make main spells be recast, check out https://trello.com/c/f3tLFYlJ/27-quirk-
 ## Kit Manager:
 
 * **File name:** `kits.yml`
-* `QuirkDuration` - Spell tag that should be set for all buff spells of a kit. All spells with this tag are cleansed from the player whenever their kit is modified.
+* `tagBuffTag` - Spell tag that should be set for all buff spells of a kit. All spells with this tag are cleansed from the player whenever their kit is modified.
 * `kits` - Map of all kit components.
 **A Kit Component:**
 ```
