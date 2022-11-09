@@ -1,11 +1,11 @@
-## Quirk skins:
+## Kit skins:
 
-This documents how to make main spells be recast. These main spells need to have the property `quirk-skins`. This is a configuration section with quirks as keys. The quirks need to have their quirk skins as keys. The quirk skins need to have a list of chromas in a list, even the Default one.
+This documents how to make main spells be recast. These main spells need to have the property `kit-skins`. This is a configuration section with kits as keys. The kits need to have their kit skins as keys. The kit skins need to have a list of chromas in a list, even the Default one.
 
 Here's the example Jet (Smoke) has.
 
 ```yml
-quirk-skins:
+kit-skins:
     Jet:
         Smoke: [Default]
 ```
@@ -13,7 +13,7 @@ quirk-skins:
 And here's the example Decay (DeepBlue) has. The Default chroma is still required.
 
 ```yml
-quirk-skins:
+kit-skins:
     Decay:
         SnowdownShowdown: [Default, DeepBlue]
 ```
