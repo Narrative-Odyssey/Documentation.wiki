@@ -66,17 +66,16 @@ CustomItems:
 * **File name:** `kitSkins.yml`
 * Tree defining kit skins. Structure:
 ```yml
-kitSkins:
-    <Kit>:
-        # Without chroma, this should be a string value, defining in-game name.
-        <KitSkin>: "&6Name"
-        # For chromas,. this should be a configuration section.
-        <kitSkin>:
-            # Skin's in-game name.
-            name: "&6Name"
-            # Map of kit skin names.
-            chromas:
-                <Chroma>: "&6In-game name"
+<Kit>:
+    # Without chroma, this should be a string value, defining in-game name.
+    <KitSkin>: "&6Name"
+    # For chromas. This should be a configuration section.
+    <kitSkin>:
+        # Skin's in-game name.
+        name: "&6Name"
+        # Map of kit skin names.
+        chromas:
+            <Chroma>: "&6In-game name"
 ```
 To make main spells be recast, check out https://trello.com/c/f3tLFYlJ/27-quirk-skins.
 
