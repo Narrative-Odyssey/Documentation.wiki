@@ -1,8 +1,8 @@
 # List:
-- [Block models](#Block-models)
-- [Block textures](#Block-textures)
-- [Item models](#Item-models)
-- [Sounds](#Sounds)
+- [Block models](#block-models)
+- [Block textures](#block-textures)
+- [Item models](#item-models)
+- [Sounds](#sounds)
 
 
 
