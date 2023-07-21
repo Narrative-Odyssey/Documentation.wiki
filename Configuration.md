@@ -1,13 +1,13 @@
 # Modules:
 
 List:
-* [Nameplates](#Nameplates)
-* [Custom Items](#Custom-Items)
+* [Nameplates](#nameplates)
+* [Custom Items](#custom-items)
 * [Discord](#Discord)
-* [Player Status (MOTD)](#Player-Status-motd)
-* [Tags](#Tags)
-* [Kit Skins](#Kit-Skins)
-* [Kit Manager](#Kit-Manager)
+* [Player Status (MOTD)](#player-status-motd)
+* [Tags](#tags)
+* [Kit Skins](#kit-skins)
+* [Kit Manager](#kit-manager)
 
 Every configuration change requires a reload of the plugin ([[Commands]]). Any MagicSpells-related configuration also requires a MAgicSpells reload.
 
