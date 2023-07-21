@@ -1,14 +1,14 @@
 # Custom Spells:
-- [Damage Manager Spell](#Damage-Manager-Spell)
-- [Fake Explode Spell](#Fake-Explode-Spell)
-- [Change Hitbox Spell](#Change-Hitbox-Spell)
-- [Modify Buff Duration Spell](#Modify-Buff-Duration-Spell)
-- [Damage Record Spell](#Damage-Record-Spell)
-- [Buff Haste Spell](#Buff-Haste-Spell)
-- [Equation Target Spell](#Equation-Target-Spell)
-- [Change Hitbox Spell](#Change-Hitbox-Spell)
-- [Potion Effect Queue Spell](#Potion-Effect-Queue-Spell)
-- [Absorption Spell](#Absorption-Spell)
+- [Damage Manager Spell](#damage-manager-spell)
+- [Fake Explode Spell](#fake-explode-spell)
+- [Change Hitbox Spell](#change-hitbox-spell)
+- [Modify Buff Duration Spell](#modify-buff-duration-spell)
+- [Damage Record Spell](#damage-record-spell)
+- [Buff Haste Spell](#buff-haste-spell)
+- [Equation Target Spell](#equation-target-spell)
+- [Change Hitbox Spell](#change-hitbox-spell)
+- [Potion Effect Queue Spell](#potion-effect-queue-spell)
+- [Absorption Spell](#absorption-Spell)
 
 
 
