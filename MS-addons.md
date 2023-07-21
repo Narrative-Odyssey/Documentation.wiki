@@ -1,8 +1,8 @@
 # List:
-- [Meta variables](#Meta-variables)
-- [Conditions](#Conditions)
-- [Passive triggers](#Passive-triggers)
-- [Spell effects](#Spell-effects)
+- [Meta variables](#meta-variables)
+- [Conditions](#conditions)
+- [Passive triggers](#passive-triggers)
+- [Spell effects](#spell-effects)
 
 
 
