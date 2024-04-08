@@ -1,5 +1,5 @@
 ```yml
-spell-class: "com.jasperlorelai.DamageRecordSpell"
+spell-class: "eu.jasperlorelai.DamageRecordSpell"
 ```
 
 Extends from [Buff Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Buff-Spell).

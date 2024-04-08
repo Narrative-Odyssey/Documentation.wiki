@@ -1,5 +1,5 @@
 ```yml
-spell-class: "com.jasperlorelai.DamageManagerSpell"
+spell-class: "eu.jasperlorelai.DamageManagerSpell"
 ```
 
 Extends from base [Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Spell-Configuration) - cannot be sub-cast, but triggers like a PassiveSpell.

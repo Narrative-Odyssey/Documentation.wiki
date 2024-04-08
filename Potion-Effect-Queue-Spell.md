@@ -1,5 +1,5 @@
 ```yml
-spell-class: "com.jasperlorelai.PotionEffectQueueSpell"
+spell-class: "eu.jasperlorelai.PotionEffectQueueSpell"
 ```
 
 
@@ -48,7 +48,7 @@ There's a difference between the **running** effect and a **queued** one. Runnin
 
 ```yml
 potion_effect_queue:
-  spell-class: "com.jasperlorelai.PotionEffectQueueSpell"
+  spell-class: "eu.jasperlorelai.PotionEffectQueueSpell"
   helper-spell: true
   potion-effects:
     # Flow style section

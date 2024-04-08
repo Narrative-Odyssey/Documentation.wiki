@@ -1,5 +1,5 @@
 ```yml
-spell-class: "com.jasperlorelai.EquationTargetSpell"
+spell-class: "eu.jasperlorelai.EquationTargetSpell"
 ```
 
 Extends from [Instant Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Instant-Spell).

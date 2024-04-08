@@ -1,5 +1,5 @@
 ```yml
-spell-class: "com.jasperlorelai.FakeExplodeSpell"
+spell-class: "eu.jasperlorelai.FakeExplodeSpell"
 ```
 
 

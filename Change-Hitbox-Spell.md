@@ -1,5 +1,5 @@
 ```yml
-spell-class: "com.jasperlorelai.ChangeHitboxSpell"
+spell-class: "eu.jasperlorelai.ChangeHitboxSpell"
 ```
 
 Mimic the configured entity's hitbox. Extends from [Buff Spell](https://github.com/TheComputerGeek2/MagicSpells/wiki/Buff-Spell).

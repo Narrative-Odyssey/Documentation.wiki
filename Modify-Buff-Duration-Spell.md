@@ -1,5 +1,5 @@
 ```yml
-spell-class: "com.jasperlorelai.ModifyBuffDurationSpell"
+spell-class: "eu.jasperlorelai.ModifyBuffDurationSpell"
 ```
 
 
