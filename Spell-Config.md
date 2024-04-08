@@ -25,7 +25,7 @@ kit-skins:
 
 Ability masks can have a `value` (item amount) and a `state` (Custom Model Data from [Ability Items](https://github.com/MHAProdigy/MHAProdigy/wiki/Resource-pack#ability-models)).
 
-The value of a mask will automatically be rounded to an int and clamped to the interval `[1, 127]` (because the item amount cannot exceed that interval for the time being). Further in this document, the **poly** state will refer to polychromatic (colored texture), while **mono** will refer to monochromatic (the gray texture, firstly only used for abilities on cooldown).
+The value of a mask will automatically be rounded to an int and clamped to the interval `[1, 127]` (because the item amount cannot exceed that interval for the time being). Further, in this document, the **poly** state will refer to polychromatic (colored texture), while **mono** will refer to monochromatic (the gray texture, firstly only used for abilities on cooldown).
 
 By default, all default spells have:
 1. A cooldown mask that is only displayed if the spell IS on cooldown, with the mono state and a value of the cooldown.

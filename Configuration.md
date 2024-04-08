@@ -5,11 +5,10 @@ List:
 * [Custom Items](#custom-items)
 * [Discord](#Discord)
 * [Player Status (MOTD)](#player-status-motd)
-* [Tags](#tags)
 * [Kit Skins](#kit-skins)
 * [Kit Manager](#kit-manager)
 
-Every configuration change requires a reload of the plugin ([[Commands]]). Any MagicSpells-related configuration also requires a MAgicSpells reload.
+Every configuration change requires a reload of the plugin ([[Commands]]). Any MagicSpells-related configuration also requires a MagicSpells reload.
 
 
 

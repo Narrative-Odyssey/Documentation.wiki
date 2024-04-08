@@ -9,8 +9,8 @@
 ---
 ## Meta variables:
 
-| **Variable** | **Description** |
-|--------------|-----------------|
+| Variable | Description |
+|:---------|:------------|
 | `meta_kit` | Color coded, full name. |
 | `meta_kit_tier_[1,2,3]` | |
 | `meta_kit_internal` | Internal name. |
@@ -22,11 +22,11 @@
 ---
 ## Conditions:
 
-| **Condition**               | **Description**                                                                                              |
-|-----------------------------|--------------------------------------------------------------------------------------------------------------|
+| Condition | Description |
+|:----------|:------------|
 | `placeholder %placeholder%` | Returns `true`/`false` or `yes`/`no`. Use `placeholder %placeholder%:value__with__spaces` to check equality. |
-| `haskitskin (kit;skin)[;chroma]` ||
-| `abilitymodeactive` ||
+| `haskitskin (kit;skin)[;chroma]` |  |
+| `abilitymodeactive` |  |
 
 
 ---
@@ -42,12 +42,18 @@
 * **Name:** `hurt`
 * **Description:** Default entity hurt animation without sounds.
 
+
 ### Arm Animation effect:
 * **Name:** `armanimation`
 * **Description:** This type of effect can only be played if it's not running already. The duration of it is 5 ticks.
-* **Effect properties:**
+* **Effect properties (support [expressions](https://github.com/TheComputerGeek2/MagicSpells/wiki/Expression#string)):**
 
-| **Option**  | **Description**                         | **Type**  | **Default value** |
-|-------------|-----------------------------------------|-----------|-------------------|
-| `broadcast` | Whether to play the effect to everyone. | `boolean` | `true`            |
-| `offhand`   |                                         | `boolean` | `false`           |
+| Option | Type | Default |
+|:-------|:----:|:-------:|
+| `broadcast` | Boolean | `true` |
+| `offhand` | Boolean | `false` |
+
+
+### Real Nova:
+
+Same as [MS' `nova` effect](https://github.com/TheComputerGeek2/MagicSpells/wiki/Nova-Effect), but uses real blocks and doesn't support the `range` option.
