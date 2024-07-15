@@ -6,4 +6,4 @@ Mimic the configured entity's hitbox. Extends from [Buff Spell](https://github.c
 
 | Option | Type |
 |--------|------|
-| `entity` | [Entity Data](https://github.com/TheComputerGeek2/MagicSpells/wiki/Entity-Data-for-Beta-13-and-later) |
+| `entity` | [Entity Data](https://github.com/TheComputerGeek2/MagicSpells/wiki/Entity-Data-for-Beta-13) |
